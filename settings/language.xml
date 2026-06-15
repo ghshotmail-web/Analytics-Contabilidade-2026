@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+   <language version="1.0.8" htmlParse="true">;
+
+        <!-- 0. FILE INFORMATION -->
+        <info order="0-1" id="languageFileVersion">1.0.0</info>
+        <info order="0-2" id="iterationDate">2025-08-31</info>
+        <info order="0-3" id="studyTitle">Teste_Q-Method</info> 
+        <info order="0-4" id="creationDate">2026-6-9@14:41</info> 
+
+        <!-- 1. MULTIPLE SCREENS AND FOOTER -->
+        <item order= "1-1" id="btnHelp">Ajuda</item>
+        <item order= "1-2" id="fontSizeText">Tamanho do texto</item>
+        <item order= "1-3" id="cardHeightText">Altura do cartão</item>
+        <item order= "1-4" id="btnNext">Continuar</item>
+        <item order= "1-5" id="stepCompletedMessage">Você concluiu esta etapa. Por favor, clique no {{{b}}}botão azul &quot;Continuar&quot;{{{/b}}} no canto inferior direito da tela para ir para a próxima etapa.</item>
+        <item order= "1-6" id="screenOrientationText">Por favor, use a orientação retrato/ vertical.</item>
+        <item order= "1-7" id="mobileTextSize">Texto</item>
+        <item order= "1-8" id="mobileViewSize">Visualização</item>
+        <item order= "1-9" id="mobileModalButtonCancel">Cancelar</item>
+        <item order= "1-10" id="expandViewMessage">Toque no botão &quot;+&quot; de visualização abaixo para expandir a área de visualização e ocultar esta mensagem.</item>
+        
+       <!-- 2. PREVENT MOBILE ACCESS SCREEN -->
+       <item order= "2-1" id="preventMobileTitle">Restrição de aparelho</item>
+       <item order= "2-2" id="preventMobileMessage">Por favor, considere usar um computador.</item>
+        
+        <!-- 3. CONSENT SCREEN -->
+        <item order= "3-1" id="consentTitleBarText">Consentimento de pesquisa</item>
+        <item order= "3-2" id="consentText">Você está convidado a participar de um estudo de pesquisa conduzido por Gabriel Henrique dos Santos, mestrando na Universidade Estadual do Oeste do Paraná (Unioeste). {{{br /}}} Antes de decidir participar, é importante que você entenda por que a pesquisa está sendo realizada e o que ela envolverá. Por favor, reserve um tempo para ler as seguintes informações com atenção. Sinta-se à vontade para entrar em contato com a equipe de pesquisa se tiver alguma dúvida.{{{br /}}}{{{br /}}}{{{b}}}Objetivo do estudo{{{/b}}}{{{br /}}}O objetivo deste estudo é compreender como a transformação digital é percebida pelos profissionais de contabilidade, especialmente ligada à análise de dados. {{{br /}}}{{{br /}}}{{{b}}}Procedimentos do estudo{{{/b}}}{{{br /}}}Você será solicitado a avaliar uma série de afirmações, ordená-las e depois refletir sobre a ordenação. Além disso, há um breve questionário no final. O estudo levará aproximadamente 15 minutos. {{{br /}}}{{{br /}}}{{{b}}}Confidencialidade{{{/b}}}{{{br /}}}Todas as informações coletadas neste estudo serão mantidas estritamente confidenciais. Os dados serão armazenados com segurança e apenas a equipe de pesquisa terá acesso a eles. Sua identidade não será divulgada em nenhum relatório ou publicação resultante deste estudo.{{{br /}}}{{{br /}}}{{{b}}}Participação voluntária{{{/b}}}{{{br /}}}Sua participação neste estudo é totalmente voluntária. Você é livre para se retirar a qualquer momento, sem qualquer penalidade. Se você decidir se retirar, feche a página da web e quaisquer dados coletados até esse ponto serão excluídos.{{{br /}}}{{{br /}}}{{{b}}}Consentimento{{{/b}}}{{{br /}}}Ao clicar no botão &quot;Concordar e Continuar&quot; na parte inferior desta página, você está indicando que leu e compreendeu as informações fornecidas e que concorda em participar deste estudo. Se você tiver alguma dúvida sobre este estudo, entre em contato com Gabriel Henrique, e-mail: gabriel.santos31@unioeste.br.</item>
+        <item order= "3-3" id="consentHelpModalHead">Informações de contato</item>
+        <item order= "3-4" id="consentHelpModalText">Obrigado por participar deste projeto de pesquisa universitária. Você pode entrar em contato com a equipe de pesquisa por e-mail em gabriel.santos31@unioeste.br</item>
+        <item order= "3-5" id="btnHelpConsent">Informações de contato</item>
+        <item order= "3-6" id="btnNextConsent">Concordo e Continuar</item>
+
+        <!-- 4. ACCESS CONTROL - only displayed if access is restricted -->
+        <item order= "4-1" id="loginWelcomeText">{{{center}}}{{{/center}}}{{{h3}}}Bem-vindo!{{{/h3}}}{{{/center}}}{{{br/}}} Obrigado por participar deste projeto de pesquisa em Metodologia-Q. {{{br/}}}Por favor, {{{b}}}faça login{{{/b}}} usando o formulário abaixo para iniciar o processo.</item>
+        <item order= "4-2" id="loginHeaderText">Entrar</item>
+        <item order= "4-3" id="loginPartIdText">Por favor, insira seu nome ou ID de participante</item>
+        <item order= "4-4" id="accessCodeText">Código de acesso</item>
+        <item order= "4-5" id="accessInputText">Por favor, insira o código de acesso para esta pesquisa.</item>
+        <item order= "4-6" id="partIdWarning">Nome ou ID inválido</item>
+        <item order= "4-7" id="accessCodeWarning">Código de acesso inválido</item>
+        <item order= "4-8" id="loginSubmitButtonText">Enviar</item>
+        
+        <!-- 5. WELCOME (LANDING) SCREEN -->
+        <item order= "5-1" id="landingHead">Projeto de pesquisa de mestrado</item>
+        <item order= "5-2" id="welcomeText">{{{h2}}}Data Analytics na Contabilidade{{{/h2}}}{{{br/}}}{{{br/}}}{{{p}}}Obrigado por participar deste projeto de pesquisa!{{{/p}}}{{{br/}}}</item>        
+        <item order= "5-3" id="landingHelpModalHead">Bem-vindo!</item>
+        <item order= "5-4" id="landingHelpModalText">Obrigado por participar desta pesquisa. Por favor, clique no botão &quot;{{{b}}}Continuar{{{/b}}}&quot; no canto inferior direito da tela para ir para a próxima etapa.</item>
+        <item order= "5-5" id="btnHelpLanding">Ajuda</item>
+        <item order= "5-6" id="btnNextLanding">Continuar</item>
+
+        <!-- 6. MOBILE WELCOME (LANDING) SCREEN -->
+        <item order= "6-1" id="mobileWelcomeText">{{{h2}}}Data Analytics na Contabilidade{{{/h2}}}{{{br/}}}{{{br/}}}{{{p}}}Obrigado por participar deste projeto de pesquisa!{{{/p}}}{{{br/}}}</item>
+
+        <!-- 7. PRESORT: rough sorting into three piles -->
+        <item order= "7-1" id="logInFirst">Por favor, conclua o processo de login primeiro.</item>
+        <item order= "7-2" id="titleBarText">Ordenamento preliminar</item>
+        <item order= "7-3" id="presortAgreement">Concordo (3)</item>
+         <item order= "7-3b" id="press1">(ou pressione 1)</item>
+        <item order= "7-4" id="presortNeutral">Neutro (2)</item>
+         <item order= "7-4b" id="press2">(ou pressione 2)</item>
+        <item order= "7-5" id="presortDisagreement">Discordo (1)</item>
+         <item order= "7-5b" id="press3">(ou pressione 3)</item>
+        <item order= "7-6" id="presortStatements">Afirmações</item>
+        <item order= "7-7" id="presortOnPageInstructions">{{{div style=&quot;font-size: 24px&quot;}}}Clique e arraste os cartões ou pressione as teclas &quot;1&quot;, &quot;2&quot; ou &quot;3&quot; para ordenar as afirmações.{{{/div}}}</item>
+        <item order= "7-8" id="presortModalHead">Etapa 1 de 5</item>
+        <item order= "7-9" id="presortModalText">Leia as seguintes afirmações cuidadosamente e divida-as em três pilhas: uma pilha para afirmações com as quais você tende a discordar, uma pilha para cartões com os quais você tende a concordar e uma pilha para o restante. As alterações podem ser feitas posteriormente.{{{br/}}}{{{br/}}}Se você quiser ler esta instrução uma segunda vez, clique no botão de ajuda no canto inferior esquerdo.{{{br/}}}</item>
+        <item order= "7-10" id="presortPreventNavModalHead">Navegação desabilitada</item>
+        <item order= "7-11" id="presortPreventNavModalText">Por favor, termine o ordenamento preliminar antes de ir para a próxima etapa.</item>
+        <item order= "7-12" id="presortFinishedModalHead">Ordenamento preliminar concluído</item>
+        <item order= "7-13" id="presortFinishedModalText">Você concluiu esta etapa. Por favor, clique no botão &quot;Continuar&quot; no canto inferior direito da página para ir para a próxima etapa.</item>
+        <item order= "7-14" id="presortImageSortInstructions">Para ampliar uma imagem, posicione o ponteiro do mouse sobre ela e clique duas vezes. {{{br/}}}{{{br/}}} Para comparar imagens, {{{u}}}pressione e segure{{{/u}}} a tecla {{{b}}}{{{i}}}Shift{{{/i}}}{{{/b}}} no teclado e depois clique duas vezes em DUAS imagens com o mouse.</item>        
+
+        <!-- 8. MOBILE PRESORT -->
+        <item order= "8-1" id="mobilePresortHelpModalHead">Etapa 1 de 5{{{br /}}}Avaliação de afirmações</item>
+        <item order= "8-2" id="mobilePresortHelpModalText">Toque no botão apropriado para atribuir um valor a cada afirmação. {{{br /}}}{{{br /}}} Se você {{{b}}}concorda{{{/b}}} com a afirmação, toque no botão verde &quot;+&quot;.{{{br /}}}{{{br /}}} Se você {{{b}}}discorda{{{/b}}} da afirmação, toque no botão vermelho &quot;-&quot;. {{{br /}}}{{{br /}}}Se você não tiver certeza, toque no botão &quot;?&quot;. {{{br /}}}{{{br /}}} Há {{{b}}}32 afirmações{{{/b}}} nesta pesquisa. {{{br /}}}{{{br /}}} Se você quiser {{{b}}}alterar{{{/b}}} sua avaliação, toque no {{{b}}}ícone refazer{{{/b}}} ao lado da afirmação.</item>
+        <item order= "8-3" id="mobilePresortConditionsOfInstruction">Avalie as afirmações de acordo com sua experiência</item>
+        <item order= "8-4" id="mobilePresortCompletedLabel">Avaliações concluídas</item>
+        <item order= "8-5" id="mobilePresortAssignLeft">Discordo</item>
+        <item order= "8-6" id="mobilePresortAssignRight">Concordo</item>
+        <item order= "8-7" id="mobilePresortRedoModalHead">Reavaliar afirmação</item>
+        <item order= "8-8" id="mobilePresortRedoModalConfirmButton">Confirmar</item>
+        <item order= "8-9" id="mobilePresortEvaluationsComplete">{{{div}}}{{{b}}}Todas as afirmações foram avaliadas.{{{/b}}} {{{br /}}}{{{br /}}}Por favor, revise as afirmações para confirmar. {{{br /}}}{{{br /}}}{{{div}}}</item>
+        <item order= "8-10" id="mobilePresortFinishedModalHead">Etapa 1 de 5{{{br /}}}Avaliação de afirmações</item>
+        <item order= "8-11" id="mobilePresortFinishedModalText">O processo de avaliação está completo. {{{br/}}}{{{br/}}} Por favor, {{{b}}}revise as afirmações{{{/b}}} para confirmar. {{{br /}}}{{{br /}}}Se você quiser fazer uma alteração, toque no ícone &quot;Refazer&quot; à esquerda da afirmação.{{{br /}}}{{{br /}}}Quando estiver satisfeito com todas as suas avaliações, toque no {{{b}}}botão &quot;Continuar&quot;{{{/b}}} no canto inferior direito.</item>
+        <item order= "8-12" id="mobilePresortPreventNavModalHead">Navegação desabilitada</item>
+        <item order= "8-13" id="mobilePresortPreventNavModalText">Por favor, termine as avaliações antes de ir para a próxima etapa.</item>      
+        <item order= "8-14" id="mobilePresortProcessCompleteMessage">O processo de avaliação está completo. {{{br/}}}{{{br/}}} Por favor, clique no botão de navegação no canto inferior direito para ir para a próxima etapa.</item>      
+             
+
+        <!-- 9. THINNING -->
+        <item order= "9-1" id="thinningHelpModalHead">Refine suas avaliações</item>
+         <item order= "9-2" id="thinningHelpModalText">Por favor, observe novamente as afirmações que você avaliou na etapa anterior. Escolha aquelas que você sente que são a melhor expressão da sua perspectiva.</item>
+         <item order= "9-3" id="thinPageTitle">Refine suas avaliações</item>
+         <item order= "9-4" id="thinPageSubmitButton">Enviar</item>
+         <item order= "9-5" id="numStatementsToSelect">Número de afirmações a selecionar</item>
+         <item order= "9-6" id="currentlySelectedNumber">Número atual de afirmações selecionadas</item>
+         <item order= "9-7" id="initialInstructionPart1">Abaixo estão as afirmações que você avaliou positivamente na etapa anterior. Agora, escolha o número de afirmações com as quais você {{{b}}}MAIS CONCORDA{{{/b}}}.{{{br /}}}{{{br /}}}</item>
+         <item order= "9-8" id="initialInstructionPart2">Em seguida, continue a selecionar as afirmações com as quais você {{{b}}}MAIS CONCORDA{{{/b}}}.{{{br /}}}{{{br /}}}</item>
+         <item order= "9-9" id="initialInstructionPart3">Outro conjunto de afirmações aparecerá na tela depois que você clicar no botão &quot;Enviar&quot;.</item>
+         <item order= "9-10" id="initialInstructionPartNeg1">Abaixo estão as afirmações que você avaliou negativamente na etapa anterior. Agora, escolha as afirmações com as quais você {{{mark}}}{{{b}}}MAIS DISCORDA{{{/b}}}{{{/mark}}}.</item>
+         <item order= "9-11" id="initialInstructionPartNeg2">Em seguida, continue a selecionar as afirmações com as quais você {{{mark}}}MAIS DISCORDA{{{/mark}}} .</item>
+         <item order= "9-12" id="finalInstructions">Processo de refinamento concluído. Clique no botão &quot;Continuar&quot; no canto inferior direito para ir para a próxima etapa.</item>
+         <item order= "9-13" id="thinningPreventNavModalHead">Navegação desabilitada</item>
+         <item order= "9-14" id="thinningPreventNavModalText">Por favor, termine o processo de refinamento antes de ir para a próxima etapa.</item>
+         
+        <!-- 10. MOBILE THINNING -->
+        <item order="10-1" id="mobileThinHelpModalHead">Etapa 2 de 5{{{br/}}}Processo de refinamento</item>
+        <item order="10-2" id="mobileThinHelpModalText">Durante esta etapa, você será solicitado a {{{b}}}revisar as afirmações{{{/b}}} que você avaliou e escolher aquelas com as quais você mais concorda ou discorda.{{{br/}}}{{{br/}}}Você pode precisar {{{b}}}rolar para baixo{{{/b}}} para ver todas as afirmações.{{{br/}}}{{{br/}}}Para {{{b}}}selecionar uma afirmação{{{/b}}}, toque no bloco da afirmação. A cor da afirmação mudará para amarelo.{{{br/}}}{{{br/}}}Quando você tiver selecionado o {{{b}}}número correto{{{/b}}} de afirmações, o botão &quot;Enviar&quot; mudará para {{{b}}}azul{{{/b}}}. {{{br/}}}{{{br/}}}Para facilitar a comparação das afirmações, você pode {{{b}}}reordená-las{{{/b}}} tocando nas setas para cima e para baixo localizadas nos lados direito ou esquerdo da afirmação.{{{br/}}}{{{br/}}}Você também pode {{{b}}}mover um grupo{{{/b}}} de afirmações selecionadas para o topo da lista {{{b}}}pressionando longamente{{{/b}}} (cerca de 1 segundo) nas setas à direita de uma afirmação.</item>
+        <item order="10-3" id="mobileThinConditionsOfInstruction">Refine suas avaliações</item>
+          <item order="10-4" id="mobileThinSelectedText">Selecionado</item>
+        <item order="10-5" id="mobileThinSubmitButtonText">Enviar</item>
+        <item order="10-6" id="mobileGuidanceModalLeft1Header">Etapa 2 de 5{{{br/}}} Processo de refinamento</item>
+        <item order="10-7" id="mobileGuidanceModalLeft1Text">Passo 2. Em seguida, por favor, observe todas as afirmações que você avaliou {{{b}}}negativamente{{{/b}}} e selecione aquelas com as quais você {{{b}}}mais discorda{{{/b}}} {{{br/}}}Você pode precisar {{{b}}}rolar para baixo{{{/b}}} para ver todas as afirmações.</item>
+        <item order="10-8" id="mobileGuidanceModalRight2Header">Etapa 2 de 5{{{br/}}} Processo de refinamento</item>
+        <item order="10-9" id="mobileGuidanceModalRight2Text">Em seguida, mais uma vez observe as afirmações restantes que você avaliou {{{b}}}positivamente{{{/b}}} e {{{b}}}selecione{{{/b}}} o {{{b}}}próximo conjunto{{{/b}}} de afirmações com as quais você {{{b}}}mais concorda{{{/b}}}.</item>
+        <item order="10-10" id="mobileGuidanceModalLeft2Header">Etapa 2 de 5{{{br/}}} Processo de refinamento</item>
+        <item order="10-11" id="mobileGuidanceModalLeft2Text">Em seguida, mais uma vez observe as afirmações restantes que você avaliou {{{b}}}negativamente{{{/b}}} e {{{b}}}selecione{{{/b}}} o {{{b}}}próximo conjunto{{{/b}}} de afirmações com as quais você {{{b}}}mais discorda{{{/b}}}.</item>
+        <item order="10-12" id="mobileThinScrollBottomModalHead">Confirmação desabilitada</item>
+        <item order="10-13" id="mobileThinScrollBottomModalText">Por favor, role até o final e revise todas as afirmações antes de confirmar suas seleções.</item>
+        <item order="10-14" id="moveTopMobileHead">Confirmar movimento</item>
+        <item order="10-15" id="moveTopMobileText">Move this statement to the top of the list?</item>
+        <item order="10-16" id="moveTopMobileButtonOK">Sim</item>
+        <item order="10-17" id="mobileThinPreventNavModalHead">Navegação desabilitada</item>
+        <item order="10-18" id="mobileThinPreventNavModalText">Por favor, complete o processo de refinamento antes de navegar para a próxima página.</item>
+        <item order="10-19" id="mobileThinProcessCompleteMessage">O processo de refinamento está completo. {{{br/}}}{{{br/}}} Por favor, clique no botão &quot;Continuar&quot; no canto inferior direito para ir para a próxima etapa.</item>
+        <item order="10-20" id="moveAllTopMobileText">Mover todas as afirmações selecionadas para o topo da lista?</item>
+        <item order="10-21" id="mobileGuidanceModalRight1Header">Etapa 2 de 5{{{br/}}} Processo de refinamento</item>
+        <item order="10-22" id="mobileGuidanceModalRight1Text">Há mais de uma etapa nesta fase. {{{br/}}}{{{br/}}}Passo 1. Por favor, observe todas as afirmações que você avaliou {{{b}}}positivamente{{{/b}}} e selecione aquelas com as quais você {{{b}}}mais concorda{{{/b}}}.{{{br/}}}{{{br/}}}Você pode precisar {{{b}}}rolar para baixo{{{/b}}} para ver todas as afirmações.</item>
+
+        <!-- 11. SORT -->
+        <item order="11-1" id="sortHelpModalHead">Passo 3 de 5</item>
+        <item order="11-2" id="sortHelpModalText">Neste passo, por favor, clique e arraste os cartões de afirmação para a coluna apropriada com base na sua perspectiva e nas instruções no topo da página. {{{br/}}}</item>
+        <item order="11-3"  id="sortAgreement">Concordo</item>
+        <item order="11-4" id="sortDisagreement">Discordo</item>
+        <item order="11-5" id="condOfInst">Ordene os cartões de acordo com sua experiência</item>
+        <item order="11-6" id="sortOverloadedColumnModalHead">Navegação desabilitada</item>
+        <item order="11-7" id="sortOverloadedColumnModalText">Uma das colunas tem muitos cartões (ela será destacada em laranja e terá uma borda tracejada). Por favor, ajuste a colocação dos cartões para que todas as colunas tenham o número correto.</item>
+
+        <!-- 12. MOBILE SORT -->
+        <item order="12-1" id="mobileSortHelpModalHead">Etapa 3 de 5{{{br/}}} Classificação final das afirmações</item>
+        <item order="12-2" id="mobileSortHelpModalText">As afirmações foram classificadas com base em suas avaliações anteriores.{{{br/}}}{{{br/}}} Aquelas afirmações com as quais você concorda devem estar no topo da lista. Aquelas com as quais você discorda devem estar na parte inferior da lista.{{{br/}}}{{{br/}}}Você precisará {{{b}}}rolar para baixo{{{/b}}} para ver todas as afirmações.{{{br/}}}{{{br/}}}Por favor, {{{b}}}revise as classificações{{{/b}}} e faça quaisquer mudanças necessárias para que o ordenamento {{{b}}}reflita com precisão sua perspectiva{{{/b}}}. {{{br/}}}{{{br/}}}{{{br/}}} Para {{{b}}}trocar as posições de afirmações vizinhas{{{/b}}}, toque nas setas para cima ou para baixo no lado direito ou esquerdo da afirmação.{{{br/}}}{{{br/}}}Para {{{b}}}trocar as posições de afirmações que estão separadas{{{/b}}}, toque em duas afirmações (a cor da afirmação mudará para amarelo) e uma mensagem de confirmação de troca aparecerá.{{{br/}}}{{{br/}}}Quando estiver satisfeito com todas as classificações, toque no botão de navegação no canto inferior direito.</item>
+        <item order="12-3" id="mobileSortConditionsOfInstruction">Classifique as afirmações de acordo com sua experiência</item>
+        <item order="12-4" id="mobileSortScrollBottomModalHead">Navegação desabilitada</item>
+        <item order="12-5" id="mobileSortScrollBottomModalText">Por favor, role até o final e revise a classificação de todas as afirmações antes de ir para a próxima etapa.</item>
+        <item order="12-6" id="mobileSortSwapModalHead">Trocar classificações das afirmações?</item>
+        <item order="12-7" id="mobileSortSwapModalConfirmButton">Trocar</item>
+        <item order="12-8" id="mobileSortSwapModalSuccessMessage">As posições das afirmações foram trocadas com sucesso.</item>
+
+       <!-- 13. POSTSORT: comments - only displayed if showStep3 = TRUE in config.xml -->
+       <item order="13-1" id="postsortModalHead">Passo 4 de 5</item>
+       <item order="13-2" id="postsortModalText">Você pode usar os botões na parte inferior da página para alterar o tamanho da fonte ou a altura do cartão.{{{br/}}}</item>
+       <item order="13-3" id="postsortHeader">Comentários pós-ordenamento</item>
+       <item order="13-4" id="postsortInstructions">{{{h3}}}Por favor, descreva seus pensamentos sobre estas afirmações com mais detalhes.{{{/h3}}}</item>
+        <item order="13-5" id="placeholder">Clique aqui para adicionar comentário</item>
+        <item order="13-6" id="placedOn">Colocado em </item>
+        <item order="13-7" id="postsortAgreement">Colocado em Concordo</item>
+        <item order="13-8" id="postsortDisagreement">Colocado em Discordo</item>
+        <item order="13-9" id="postsortBackButtonText">Voltar</item>
+        <item order="13-10" id="postsortPreventNavModalHead">Navegação desabilitada</item>
+        <item order="13-11" id="postsortPreventNavModalText">Por favor, adicione comentários a todos os cartões antes de ir para o próximo passo.</item>
+
+
+       <!-- 14. MOBILE POSTSORT: comments - only displayed if showStep3 = TRUE in config.xml -->
+       <item order="14-1" id="mobilePostsortHelpModalHead">Etapa 4 de 5{{{br/}}} Comentários pós-classificação</item>
+       <item order="14-2" id="mobilePostsortHelpModalText">Por favor, comente sobre suas classificações destas afirmações.</item>
+       <item order="14-3" id="mobilePostsortSortbarText">Comentários pós-ordenamento</item>
+       <item order="14-4" id="mobilePostsortPlaceholder">Clique aqui para adicionar comentário</item>
+       <item order="14-5" id="mobilePostsortPreventNavModalHead">Navegação desabilitada</item>
+       <item order="14-6" id="mobilePostsortPreventNavModalText">Por favor, adicione comentários a todas as afirmações antes de ir para o próximo passo.</item>
+       
+        <!-- 15. SURVEY: Additional questions, only displayed if showStep4 == TRUE -->
+        <item order="15-1" id="surveyModalHead">Passo 5 de 5</item>
+        <item order="15-2" id="surveyModalText">Finalmente, por favor, responda às seguintes perguntas sobre seu histórico.</item>
+        <item order="15-3" id="surveyHeader">Questionário pós-ordenamento</item>
+        <item order="15-4" id="surveyPreventNavModalHead">Navegação desabilitada</item>
+        <item order="15-5" id="surveyPreventNavModalText">Por favor, responda às perguntas obrigatórias (destacadas em amarelo) antes de ir para o próximo passo.</item>
+
+        <!-- 16. MOBILE SURVEY: Additional questions, only displayed if showStep4 == true -->
+        <item order="16-1" id="mobileSurveyHelpModalHead">Etapa 5 de 5{{{br/}}} Questionário pós-classificação</item>
+        <item order="16-2" id="mobileSurveyHelpModalText">Por favor, responda a estas perguntas de histórico.{{{br/}}}</item>
+
+        <!-- 17. SUBMIT -->
+        <item order="17-1" id="btnTransfer">Enviar dados</item>
+        <item order="17-2" id="transferHead">Passo final</item>
+        <item order="17-3" id="transferTextAbove">{{{h1}}}Pronto para Enviar{{{/h1}}}{{{br/}}}{{{br/}}} {{{h2}}}Por favor, clique no botão &quot;Enviar dados&quot; para transmitir seus resultados.{{{/h2}}}</item>
+        <item order="17-4" id="transferTextBelow">Por favor, aguarde a mensagem de confirmação que indica que seus dados foram enviados ao servidor com sucesso.</item>
+        <item order="17-5" id="transferOkModalHeader">Sucesso - Os dados foram enviados ao servidor.</item>   
+        <item order="17-6" id="transferOkModalText">Obrigado por usar Quince!{{{br/}}}{{{br/}}}Você pode agora fechar a aba do seu navegador.</item>
+        <item order="17-7" id="transferFailModalHeader">Falha na conexão com o servidor</item>   
+        <item order="17-8" id="transferFailModalText">Por favor, tente novamente em alguns instantes.</item>   
+        <item order="17-9" id="fallbackMessage">*** Erro - Falha na Transmissão*** {{{br/}}}{{{br/}}}Por favor, verifique sua conexão com a internet e clique no botão &quot;Enviar Dados&quot; novamente.</item>   
+        <item order="17-10" id="btnDownload">Baixar</item>   
+        <item order="17-11" id="goodbyeMessage">{{{div}}}Obrigado!{{{/div}}} {{{br /}}}{{{div}}}Você pode agora fechar a aba do navegador{{{/div}}}</item>   
+
+        <!-- 18. MOBILE SUBMIT -->
+        <item order="18-1" id="mobileSortTitleBar">Enviar dados</item>
+
+        <!-- 19. EMAIL -->
+        <item order="19-1" id="checkInternetMessage">*** Erro - Falha na transmissão ***{{{br/}}}{{{br/}}}Por favor, verifique sua conexão com a internet e clique novamente no botão &apos;Enviar dados&apos;.</item>
+        <item order="19-2" id="btnTransferEmail">Enviar resultados por e-mail</item>
+        <item order="19-3" id="submitFailMessage">Não foi possível conectar ao banco de dados.{{{br/}}}{{{br/}}}Clique no botão para enviar um e-mail contendo os dados para a equipe de pesquisa.</item>  
+        <item order="19-4" id="defaultEmailClientFail">Seu aplicativo de e-mail padrão deveria ter aberto automaticamente com os resultados no corpo do e-mail. Se não abriu, por favor, use os botões abaixo para copiar e colar suas informações em um e-mail.</item>   
+        <item order="19-5" id="clipboardEmail">Copiar endereço de e-mail para a área de transferência</item>  
+        <item order="19-6" id="clipboardResults">Copiar resultados para a área de transferência</item>  
+        <item order="19-7" id="copiedText">Copiado!</item>  
+        <item order="19-8" id="downloadResultsButtonText">Baixar resultados</item>  
+        <item order="19-9" id="emailBodyMessage">Você não precisa adicionar nada a este e-mail. Por favor, apenas clique no botão ENVIAR.</item>
+
+        <!-- 20. LINKING -->
+        <item order="20-1" id="linkedProjectMessage">Por favor, clique no botão para iniciar o próximo ordenamento Q</item>   
+         <item order="20-2" id="linkedProjectBtnMessage">Iniciar próximo ordenamento Q</item>   
+
+        <!-- 21. LOCAL DATA COLLECTION -->  
+        <item order="21-1" id="localHeader">Painel de Controle de Ordenação Q Offline</item>
+        <item order="21-2" id="partIdText">Nome do Participante</item>
+        <item order="21-3" id="usercodeText">Código de Usuário</item>
+        <item order="21-4" id="localStartButtonText">Iniciar Ordenação Q</item>
+        <item order="21-5" id="localDeleteButtonText">Excluir</item>
+        <item order="21-6" id="localDownloadButtonText">Salvar Dados da Ordenação Q em Disco</item>
+        <item order="21-7" id="storedQsortsHeaderText">Ordenações Q Armazenadas</item>
+        <item order="21-8" id="localDeleteModalHead">Excluir Dados Armazenados no Navegador?</item>
+        <item order="21-9" id="localDeleteModalText">Isto excluirá os dados da ordenação Q do participante que estão atualmente armazenados no navegador. Você normalmente faria isso apenas ao iniciar um novo projeto.{{{br/}}}{{{br/}}}{{{b}}}ATENÇÃO - Dados excluídos não podem ser recuperados.{{{/b}}} {{{br/}}}{{{br/}}} {{{center}}}{{{/center}}}</item>
+        <item order="21-10" id="localParticipantsText">Participantes</item>
+        <item order="21-11" id="localSaveDataButton">Salvar Dados do Participante na Memória do Navegador</item>
+        <item order="21-12" id="localSubmitSuccessModalHeader">Sucesso</item>
+        <item order="21-13" id="localSubmitSuccessModalText">Os dados da ordenação Q do participante foram salvos com sucesso na memória do navegador</item>
+        <item order="21-14" id="localSaveBeforeDeleteModalHeader">Exclusão Desabilitada</item>
+        <item order="21-15" id="localSaveBeforeDeleteModalText">Salve os Dados da Ordenação Q em Disco antes de excluir.</item>
+        <item order="21-16" id="returnToLocalPanelButtonText">Retornar ao Painel de Controle</item>
+
+   </language>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+   <config version="1.0.8" htmlParse="false">
+
+   <!-- HIDDEN OPTIONS - DO NOT DELETE OR CHANGE -->
+   <item id="devMode">false</item> 
+   <item id="traceSorts">true</item> 
+   <item id="thinGuidanceModalMaxIterations">2</item>
+   <item id="setDefaultFontSize">true</item>
+   <item id="setDefaultFontSizePresort">true</item>
+   <item id="setDefaultFontSizeSort">true</item>
+   <item id="setDefaultFontSizePostsort">true</item>
+   <item id="setMinCardHeightPostsort">true</item>
+   <item id="useThinProcess">true</item> 
+   <item id="useMobileMode">true</item> 
+   <item id="emailSubjectLine">Quince Sort Results</item>  
+   <item id="setupTarget">baserow</item>
+   <item id="greenCardColor">#E1E1E1</item>
+   <item id="yellowCardColor">#E1E1E1</item>
+   <item id="pinkCardColor">#E1E1E1</item>
+   <item id="sortDirection">positive</item> 
+
+   <!-- 0. FILE INFORMATION -->
+   <info order="0-a" id="configFileVersion">1.0.0</info>
+   <info order="0-b" id="iterationDate">2025-08-31</info>
+   <info order="1--" id="creationDate">2026-6-2@14:13</info> 
+
+   <!-- 1. STUDY TITLE -->
+   <item order="1-a" id="studyTitle">Teste_Q-Method</item> 
+
+   <!-- 2. DATABASE SETUP -->
+   <!-- "setupTarget" options: baserow or local -->
+   <item order="2-a" id="baserowToken">5mS4SdRYt54Ojwg42HYFmefHwkcopZzF</item>
+   <item order="2-b" id="baserowDatabaseIdNumber">1007062</item>
+   <item order="2-c" id="emailAddress">gabrielhsantos99@hotmail.com</item>
+
+   <!-- 3. PREVENT MOBILE ACCESS -->
+   <item order="3-a" id="preventMobileAccess">false</item>
+
+   <!-- 4. SECOND PROJECT LINKING -->
+   <item order="4-a" id="linkToSecondProject">false</item> 
+   <item order="4-b" id="secondProjectUrl"></item> 
+
+   <!-- 5. STATEMENT OR IMAGE SORT  (imageFormat: 169 or 43)-->
+   <item order="5-a" id="useImages">false</item>
+   <item order="5-b" id="numImages">32</item>
+   <item order="5-c" id="imageFileType">jpg</item>
+   <item order="5-d" id="imageFormat">postSortImageModal169</item>
+
+   <!-- 6. CONSENT PAGE OPTIONS -->
+   <item order="6-a" id="showConsentPage">true</item>
+   <item order="6-b" id="showConsentPageHelpModal">true</item>
+   
+   <!-- 7. PROJECT ACCESS OPTIONS -->
+   <!-- options: anonymous, partId-access, partId, access -->
+   <item order="7-a" id="initialScreen">anonymous</item>
+   <item order="7-b" id="accessCode"></item>
+   
+   <!-- 8. COLOR SETTINGS  -->
+   <!-- defaults = #2a2a2a (font), #ccffcc (right), #e0e0e0 (center), #ffe0f0 (left) -->
+   <item order="8-a" id="headerBarColor">#337ab7</item>
+   <item order="8-b" id="defaultFontColor">#2a2a2a</item>
+   
+   <!-- 9. PRESORT OPTIONS -->
+   <item order="9-a" id="shuffleCards">true</item>
+   <item order="9-b" id="defaultFontSizePresort">16</item>
+
+   <!-- 10. SORT OPTIONS -->
+   <item order="10-a" id="condOfInstFontSize">16</item>
+   <item order="10-b" id="allowUnforcedSorts">false</item>
+   <item order="10-c" id="warnOverloadedColumn">true</item>
+   <item order="10-d" id="defaultFontSizeSort">12</item>
+   <item order="10-e" id="minCardHeightSort">80</item>
+
+   <!-- 11. POSTSORT OPTIONS -->
+   <item order="11-a" id="showPostsort">true</item>
+   <item order="11-b" id="showSecondPosColumn">false</item>
+   <item order="11-c" id="showSecondNegColumn">false</item>
+   <item order="11-d" id="showBackButton">true</item>
+   <item order="11-e" id="postsortCommentsRequired">true</item>
+   <item order="10-f" id="requireMinCommentLength">false</item>
+   <item order="10-g" id="minWordCountValuePostsort">16</item>
+   <item order="10-h" id="defaultFontSizePostsort">14</item>
+   <item order="10-i" id="minCardHeightPostsort">80</item>
+
+   <!-- 12. SURVEY - Survey Questions -->
+   <item order="12-a" id="showSurvey">true</item>
+
+   <item id="survey">
+        <input type="text" required="true" limited="false" limitLength="99999" restricted="false"></input>
+        <label>Qual impacto do Data Analytics você considera mais positivo e qual o mais desafiador?</label>
+        <note></note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Até 24 anos;;;25 a 34 anos;;;35 a 44 anos;;;45 a 54 anos;;;55 anos ou mais</input>
+        <label>Idade</label>
+        <note></note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Masculino;;;Feminino;;;Outro;;;Prefiro não responder</input>
+        <label>Gênero</label>
+        <note></note>
+   </item>
+
+   <item id="survey">
+        <input type="checkbox" required="true" other="false">Estudante de graduação;;;Estudante de pós-graduação (Especialização, Mestrado ou Doutorado);;;Profissional de mercado;;;Professor e/ ou pesquisador;;;Outro</input>
+        <label>Qual a sua ocupação atual?</label>
+        <note>(Marque todas as que se aplicam)</note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Sem experiência;;;Menos de 2 anos;;;2 a 5 anos;;;5 a 10 anos;;;Mais de 10 anos</input>
+        <label>Tempo de experiência na área contábil</label>
+        <note></note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Escritório de Contabilidade;;;Setor privado (empresas);;;Setor público;;;Academia (ensino e/ ou pesquisa);;;Outro</input>
+        <label>Setor de atuação principal</label>
+        <note></note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Baixo (utilizo raramente ou apenas Excel básico);;;Moderado (consulto dashboards prontos e uso Excel avançado);;;Alto (desenvolvo dashboards ou realizo análises de dados de forma frequente)</input>
+        <label>Nível de contato diário com ferramentas de Data Analytics</label>
+        <note>(PowerBI, Python, dashboards etc.)</note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Contabilidade Gerencial/ Controladoria;;;Finanças;;;Contabilidade Fiscal/ Tributária;;;Auditoria e Perícia;;;Contabilidade Geral/ Societária;;;Ensino e Pesquisa;;;Outra</input>
+        <label>Qual a sua principal área de atuação na Contabilidade?</label>
+        <note></note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Micro ou pequena empresa;;;Média empresa;;;Grande empresa;;;Setor público/ sem fins lucrativos;;;Sem vínculo profissional</input>
+        <label>Qual o porte da organização/empresa em que você trabalha atualmente?</label>
+        <note></note>
+   </item>
+
+   <item id="survey">
+        <input type="radio" required="true" other="false">Estagiário(a)/ Trainee;;;Auxiliar/ Assistente;;;Analista;;;Supervisor/ Coordenador;;;Gerente;;;Diretor;;;Professor/ Pesquisador;;;Empresário(a)/ Sócio(a);;;Outro</input>
+        <label>Qual é o seu cargo ou função principal atualmente?</label>
+        <note></note>
+   </item>
+
+
+       
+  </config>
